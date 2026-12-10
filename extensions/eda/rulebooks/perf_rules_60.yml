@@ -1,0 +1,492 @@
+---
+# Generated for the EDA max-rules-per-rulebook performance test.
+# Rule i matches when the event carries rule_count >= i, so a single event
+# can match all N rules while every rule remains distinct.
+- name: Performance rules 60
+  match_multiple_rules: false
+  hosts: all
+  sources:
+    - ansible.eda.webhook:
+        port: 5000
+  rules:
+    - name: rule_1
+      condition: event.payload.rule_count == 1
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_2
+      condition: event.payload.rule_count == 2
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_3
+      condition: event.payload.rule_count == 3
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_4
+      condition: event.payload.rule_count == 4
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_5
+      condition: event.payload.rule_count == 5
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_6
+      condition: event.payload.rule_count == 6
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_7
+      condition: event.payload.rule_count == 7
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_8
+      condition: event.payload.rule_count == 8
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_9
+      condition: event.payload.rule_count == 9
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_10
+      condition: event.payload.rule_count == 10
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_11
+      condition: event.payload.rule_count == 11
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_12
+      condition: event.payload.rule_count == 12
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_13
+      condition: event.payload.rule_count == 13
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_14
+      condition: event.payload.rule_count == 14
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_15
+      condition: event.payload.rule_count == 15
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_16
+      condition: event.payload.rule_count == 16
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_17
+      condition: event.payload.rule_count == 17
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_18
+      condition: event.payload.rule_count == 18
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_19
+      condition: event.payload.rule_count == 19
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_20
+      condition: event.payload.rule_count == 20
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_21
+      condition: event.payload.rule_count == 21
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_22
+      condition: event.payload.rule_count == 22
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_23
+      condition: event.payload.rule_count == 23
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_24
+      condition: event.payload.rule_count == 24
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_25
+      condition: event.payload.rule_count == 25
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_26
+      condition: event.payload.rule_count == 26
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_27
+      condition: event.payload.rule_count == 27
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_28
+      condition: event.payload.rule_count == 28
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_29
+      condition: event.payload.rule_count == 29
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_30
+      condition: event.payload.rule_count == 30
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_31
+      condition: event.payload.rule_count == 31
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_32
+      condition: event.payload.rule_count == 32
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_33
+      condition: event.payload.rule_count == 33
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_34
+      condition: event.payload.rule_count == 34
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_35
+      condition: event.payload.rule_count == 35
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_36
+      condition: event.payload.rule_count == 36
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_37
+      condition: event.payload.rule_count == 37
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_38
+      condition: event.payload.rule_count == 38
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_39
+      condition: event.payload.rule_count == 39
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_40
+      condition: event.payload.rule_count == 40
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_41
+      condition: event.payload.rule_count == 41
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_42
+      condition: event.payload.rule_count == 42
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_43
+      condition: event.payload.rule_count == 43
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_44
+      condition: event.payload.rule_count == 44
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_45
+      condition: event.payload.rule_count == 45
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_46
+      condition: event.payload.rule_count == 46
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_47
+      condition: event.payload.rule_count == 47
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_48
+      condition: event.payload.rule_count == 48
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_49
+      condition: event.payload.rule_count == 49
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_50
+      condition: event.payload.rule_count == 50
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_51
+      condition: event.payload.rule_count == 51
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_52
+      condition: event.payload.rule_count == 52
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_53
+      condition: event.payload.rule_count == 53
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_54
+      condition: event.payload.rule_count == 54
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_55
+      condition: event.payload.rule_count == 55
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_56
+      condition: event.payload.rule_count == 56
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_57
+      condition: event.payload.rule_count == 57
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_58
+      condition: event.payload.rule_count == 58
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_59
+      condition: event.payload.rule_count == 59
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_60
+      condition: event.payload.rule_count == 60
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+  execution_strategy: "parallel"
