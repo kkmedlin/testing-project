@@ -1,0 +1,20 @@
+---
+# Generated for the EDA max-rules-per-rulebook performance test.
+# Rule i matches when the event carries rule_count == i, so only the
+# selected rule matches.
+- name: Performance rules 1
+  match_multiple_rules: false
+  hosts: all
+  sources:
+    - ansible.eda.webhook:
+        port: 5000
+  rules:
+    - name: rule_1
+      condition: event.payload.rule_count == 1
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+  execution_strategy: "parallel"
