@@ -1,0 +1,15 @@
+---
+# Generated for the EDA max-rules-per-rulebook debug control.
+- name: Debug performance rules 1
+  match_multiple_rules: false
+  hosts: all
+  sources:
+    - ansible.eda.webhook:
+        port: 5000
+  rules:
+    - name: rule_1
+      condition: event.payload.rule_count == 1
+      actions:
+        - debug:
+            msg: "rule_1 matched"
+  execution_strategy: "parallel"
