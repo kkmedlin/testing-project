@@ -1,0 +1,3261 @@
+---
+# Generated for the 4-condition realistic rulebook family.
+# Conditions are true for every event except the unique selector, which is last.
+- name: Realistic performance rules 250
+  match_multiple_rules: false
+  hosts: all
+  sources:
+    - ansible.eda.webhook:
+        port: 5000
+  rules:
+    - name: rule_1
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 1
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_2
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 2
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_3
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 3
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_4
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 4
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_5
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 5
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_6
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 6
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_7
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 7
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_8
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 8
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_9
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 9
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_10
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 10
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_11
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 11
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_12
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 12
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_13
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 13
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_14
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 14
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_15
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 15
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_16
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 16
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_17
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 17
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_18
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 18
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_19
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 19
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_20
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 20
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_21
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 21
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_22
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 22
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_23
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 23
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_24
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 24
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_25
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 25
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_26
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 26
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_27
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 27
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_28
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 28
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_29
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 29
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_30
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 30
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_31
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 31
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_32
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 32
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_33
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 33
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_34
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 34
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_35
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 35
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_36
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 36
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_37
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 37
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_38
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 38
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_39
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 39
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_40
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 40
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_41
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 41
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_42
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 42
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_43
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 43
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_44
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 44
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_45
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 45
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_46
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 46
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_47
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 47
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_48
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 48
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_49
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 49
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_50
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 50
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_51
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 51
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_52
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 52
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_53
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 53
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_54
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 54
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_55
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 55
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_56
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 56
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_57
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 57
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_58
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 58
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_59
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 59
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_60
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 60
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_61
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 61
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_62
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 62
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_63
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 63
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_64
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 64
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_65
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 65
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_66
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 66
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_67
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 67
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_68
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 68
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_69
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 69
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_70
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 70
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_71
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 71
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_72
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 72
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_73
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 73
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_74
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 74
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_75
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 75
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_76
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 76
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_77
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 77
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_78
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 78
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_79
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 79
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_80
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 80
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_81
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 81
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_82
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 82
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_83
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 83
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_84
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 84
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_85
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 85
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_86
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 86
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_87
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 87
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_88
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 88
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_89
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 89
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_90
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 90
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_91
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 91
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_92
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 92
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_93
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 93
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_94
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 94
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_95
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 95
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_96
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 96
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_97
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 97
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_98
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 98
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_99
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 99
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_100
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 100
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_101
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 101
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_102
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 102
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_103
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 103
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_104
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 104
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_105
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 105
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_106
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 106
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_107
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 107
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_108
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 108
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_109
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 109
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_110
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 110
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_111
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 111
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_112
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 112
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_113
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 113
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_114
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 114
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_115
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 115
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_116
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 116
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_117
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 117
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_118
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 118
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_119
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 119
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_120
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 120
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_121
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 121
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_122
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 122
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_123
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 123
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_124
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 124
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_125
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 125
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_126
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 126
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_127
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 127
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_128
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 128
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_129
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 129
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_130
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 130
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_131
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 131
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_132
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 132
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_133
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 133
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_134
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 134
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_135
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 135
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_136
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 136
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_137
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 137
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_138
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 138
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_139
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 139
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_140
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 140
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_141
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 141
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_142
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 142
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_143
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 143
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_144
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 144
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_145
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 145
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_146
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 146
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_147
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 147
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_148
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 148
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_149
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 149
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_150
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 150
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_151
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 151
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_152
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 152
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_153
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 153
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_154
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 154
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_155
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 155
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_156
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 156
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_157
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 157
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_158
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 158
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_159
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 159
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_160
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 160
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_161
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 161
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_162
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 162
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_163
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 163
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_164
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 164
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_165
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 165
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_166
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 166
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_167
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 167
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_168
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 168
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_169
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 169
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_170
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 170
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_171
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 171
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_172
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 172
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_173
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 173
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_174
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 174
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_175
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 175
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_176
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 176
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_177
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 177
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_178
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 178
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_179
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 179
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_180
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 180
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_181
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 181
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_182
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 182
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_183
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 183
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_184
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 184
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_185
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 185
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_186
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 186
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_187
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 187
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_188
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 188
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_189
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 189
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_190
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 190
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_191
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 191
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_192
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 192
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_193
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 193
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_194
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 194
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_195
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 195
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_196
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 196
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_197
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 197
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_198
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 198
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_199
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 199
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_200
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 200
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_201
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 201
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_202
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 202
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_203
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 203
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_204
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 204
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_205
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 205
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_206
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 206
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_207
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 207
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_208
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 208
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_209
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 209
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_210
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 210
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_211
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 211
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_212
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 212
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_213
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 213
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_214
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 214
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_215
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 215
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_216
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 216
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_217
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 217
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_218
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 218
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_219
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 219
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_220
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 220
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_221
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 221
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_222
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 222
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_223
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 223
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_224
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 224
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_225
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 225
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_226
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 226
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_227
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 227
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_228
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 228
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_229
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 229
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_230
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 230
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_231
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 231
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_232
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 232
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_233
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 233
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_234
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 234
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_235
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 235
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_236
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 236
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_237
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 237
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_238
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 238
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_239
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 239
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_240
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 240
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_241
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 241
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_242
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 242
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_243
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 243
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_244
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 244
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_245
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 245
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_246
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 246
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_247
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 247
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_248
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 248
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_249
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 249
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_250
+      condition:
+        all:
+          - event.payload.severity == "critical"
+          - event.payload.value > 100
+          - event.payload.message is match("error.*")
+          - event.payload.rule_count == 250
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+  execution_strategy: "parallel"
