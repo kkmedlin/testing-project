@@ -9,12 +9,7 @@
         port: 5000
   rules:
     - name: rule_1
-      condition:
-        all:
-          - event.payload.severity == "critical"
-          - event.payload.value > 100
-          - event.payload.message is match("error.*")
-          - event.payload.rule_count == 1
+      condition: event.payload.severity == "critical" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.rule_count == 1
       actions:
         - run_job_template:
             organization: "Perf Org"
@@ -22,12 +17,7 @@
             job_args:
               limit: "{{ event.payload.meta.hosts }}"
     - name: rule_2
-      condition:
-        all:
-          - event.payload.severity == "critical"
-          - event.payload.value > 100
-          - event.payload.message is match("error.*")
-          - event.payload.rule_count == 2
+      condition: event.payload.severity == "critical" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.rule_count == 2
       actions:
         - run_job_template:
             organization: "Perf Org"
@@ -35,12 +25,7 @@
             job_args:
               limit: "{{ event.payload.meta.hosts }}"
     - name: rule_3
-      condition:
-        all:
-          - event.payload.severity == "critical"
-          - event.payload.value > 100
-          - event.payload.message is match("error.*")
-          - event.payload.rule_count == 3
+      condition: event.payload.severity == "critical" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.rule_count == 3
       actions:
         - run_job_template:
             organization: "Perf Org"
@@ -48,12 +33,7 @@
             job_args:
               limit: "{{ event.payload.meta.hosts }}"
     - name: rule_4
-      condition:
-        all:
-          - event.payload.severity == "critical"
-          - event.payload.value > 100
-          - event.payload.message is match("error.*")
-          - event.payload.rule_count == 4
+      condition: event.payload.severity == "critical" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.rule_count == 4
       actions:
         - run_job_template:
             organization: "Perf Org"
@@ -61,12 +41,7 @@
             job_args:
               limit: "{{ event.payload.meta.hosts }}"
     - name: rule_5
-      condition:
-        all:
-          - event.payload.severity == "critical"
-          - event.payload.value > 100
-          - event.payload.message is match("error.*")
-          - event.payload.rule_count == 5
+      condition: event.payload.severity == "critical" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.rule_count == 5
       actions:
         - run_job_template:
             organization: "Perf Org"
@@ -74,12 +49,7 @@
             job_args:
               limit: "{{ event.payload.meta.hosts }}"
     - name: rule_6
-      condition:
-        all:
-          - event.payload.severity == "critical"
-          - event.payload.value > 100
-          - event.payload.message is match("error.*")
-          - event.payload.rule_count == 6
+      condition: event.payload.severity == "critical" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.rule_count == 6
       actions:
         - run_job_template:
             organization: "Perf Org"
@@ -87,12 +57,7 @@
             job_args:
               limit: "{{ event.payload.meta.hosts }}"
     - name: rule_7
-      condition:
-        all:
-          - event.payload.severity == "critical"
-          - event.payload.value > 100
-          - event.payload.message is match("error.*")
-          - event.payload.rule_count == 7
+      condition: event.payload.severity == "critical" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.rule_count == 7
       actions:
         - run_job_template:
             organization: "Perf Org"
@@ -100,12 +65,7 @@
             job_args:
               limit: "{{ event.payload.meta.hosts }}"
     - name: rule_8
-      condition:
-        all:
-          - event.payload.severity == "critical"
-          - event.payload.value > 100
-          - event.payload.message is match("error.*")
-          - event.payload.rule_count == 8
+      condition: event.payload.severity == "critical" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.rule_count == 8
       actions:
         - run_job_template:
             organization: "Perf Org"
@@ -113,12 +73,7 @@
             job_args:
               limit: "{{ event.payload.meta.hosts }}"
     - name: rule_9
-      condition:
-        all:
-          - event.payload.severity == "critical"
-          - event.payload.value > 100
-          - event.payload.message is match("error.*")
-          - event.payload.rule_count == 9
+      condition: event.payload.severity == "critical" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.rule_count == 9
       actions:
         - run_job_template:
             organization: "Perf Org"
@@ -126,12 +81,7 @@
             job_args:
               limit: "{{ event.payload.meta.hosts }}"
     - name: rule_10
-      condition:
-        all:
-          - event.payload.severity == "critical"
-          - event.payload.value > 100
-          - event.payload.message is match("error.*")
-          - event.payload.rule_count == 10
+      condition: event.payload.severity == "critical" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.rule_count == 10
       actions:
         - run_job_template:
             organization: "Perf Org"
@@ -139,12 +89,7 @@
             job_args:
               limit: "{{ event.payload.meta.hosts }}"
     - name: rule_11
-      condition:
-        all:
-          - event.payload.severity == "critical"
-          - event.payload.value > 100
-          - event.payload.message is match("error.*")
-          - event.payload.rule_count == 11
+      condition: event.payload.severity == "critical" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.rule_count == 11
       actions:
         - run_job_template:
             organization: "Perf Org"
@@ -152,12 +97,7 @@
             job_args:
               limit: "{{ event.payload.meta.hosts }}"
     - name: rule_12
-      condition:
-        all:
-          - event.payload.severity == "critical"
-          - event.payload.value > 100
-          - event.payload.message is match("error.*")
-          - event.payload.rule_count == 12
+      condition: event.payload.severity == "critical" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.rule_count == 12
       actions:
         - run_job_template:
             organization: "Perf Org"
@@ -165,12 +105,7 @@
             job_args:
               limit: "{{ event.payload.meta.hosts }}"
     - name: rule_13
-      condition:
-        all:
-          - event.payload.severity == "critical"
-          - event.payload.value > 100
-          - event.payload.message is match("error.*")
-          - event.payload.rule_count == 13
+      condition: event.payload.severity == "critical" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.rule_count == 13
       actions:
         - run_job_template:
             organization: "Perf Org"
@@ -178,12 +113,7 @@
             job_args:
               limit: "{{ event.payload.meta.hosts }}"
     - name: rule_14
-      condition:
-        all:
-          - event.payload.severity == "critical"
-          - event.payload.value > 100
-          - event.payload.message is match("error.*")
-          - event.payload.rule_count == 14
+      condition: event.payload.severity == "critical" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.rule_count == 14
       actions:
         - run_job_template:
             organization: "Perf Org"
@@ -191,12 +121,7 @@
             job_args:
               limit: "{{ event.payload.meta.hosts }}"
     - name: rule_15
-      condition:
-        all:
-          - event.payload.severity == "critical"
-          - event.payload.value > 100
-          - event.payload.message is match("error.*")
-          - event.payload.rule_count == 15
+      condition: event.payload.severity == "critical" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.rule_count == 15
       actions:
         - run_job_template:
             organization: "Perf Org"
@@ -204,12 +129,7 @@
             job_args:
               limit: "{{ event.payload.meta.hosts }}"
     - name: rule_16
-      condition:
-        all:
-          - event.payload.severity == "critical"
-          - event.payload.value > 100
-          - event.payload.message is match("error.*")
-          - event.payload.rule_count == 16
+      condition: event.payload.severity == "critical" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.rule_count == 16
       actions:
         - run_job_template:
             organization: "Perf Org"
@@ -217,12 +137,7 @@
             job_args:
               limit: "{{ event.payload.meta.hosts }}"
     - name: rule_17
-      condition:
-        all:
-          - event.payload.severity == "critical"
-          - event.payload.value > 100
-          - event.payload.message is match("error.*")
-          - event.payload.rule_count == 17
+      condition: event.payload.severity == "critical" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.rule_count == 17
       actions:
         - run_job_template:
             organization: "Perf Org"
@@ -230,12 +145,7 @@
             job_args:
               limit: "{{ event.payload.meta.hosts }}"
     - name: rule_18
-      condition:
-        all:
-          - event.payload.severity == "critical"
-          - event.payload.value > 100
-          - event.payload.message is match("error.*")
-          - event.payload.rule_count == 18
+      condition: event.payload.severity == "critical" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.rule_count == 18
       actions:
         - run_job_template:
             organization: "Perf Org"
@@ -243,12 +153,7 @@
             job_args:
               limit: "{{ event.payload.meta.hosts }}"
     - name: rule_19
-      condition:
-        all:
-          - event.payload.severity == "critical"
-          - event.payload.value > 100
-          - event.payload.message is match("error.*")
-          - event.payload.rule_count == 19
+      condition: event.payload.severity == "critical" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.rule_count == 19
       actions:
         - run_job_template:
             organization: "Perf Org"
@@ -256,12 +161,7 @@
             job_args:
               limit: "{{ event.payload.meta.hosts }}"
     - name: rule_20
-      condition:
-        all:
-          - event.payload.severity == "critical"
-          - event.payload.value > 100
-          - event.payload.message is match("error.*")
-          - event.payload.rule_count == 20
+      condition: event.payload.severity == "critical" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.rule_count == 20
       actions:
         - run_job_template:
             organization: "Perf Org"
@@ -269,12 +169,7 @@
             job_args:
               limit: "{{ event.payload.meta.hosts }}"
     - name: rule_21
-      condition:
-        all:
-          - event.payload.severity == "critical"
-          - event.payload.value > 100
-          - event.payload.message is match("error.*")
-          - event.payload.rule_count == 21
+      condition: event.payload.severity == "critical" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.rule_count == 21
       actions:
         - run_job_template:
             organization: "Perf Org"
@@ -282,12 +177,7 @@
             job_args:
               limit: "{{ event.payload.meta.hosts }}"
     - name: rule_22
-      condition:
-        all:
-          - event.payload.severity == "critical"
-          - event.payload.value > 100
-          - event.payload.message is match("error.*")
-          - event.payload.rule_count == 22
+      condition: event.payload.severity == "critical" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.rule_count == 22
       actions:
         - run_job_template:
             organization: "Perf Org"
@@ -295,12 +185,7 @@
             job_args:
               limit: "{{ event.payload.meta.hosts }}"
     - name: rule_23
-      condition:
-        all:
-          - event.payload.severity == "critical"
-          - event.payload.value > 100
-          - event.payload.message is match("error.*")
-          - event.payload.rule_count == 23
+      condition: event.payload.severity == "critical" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.rule_count == 23
       actions:
         - run_job_template:
             organization: "Perf Org"
@@ -308,12 +193,7 @@
             job_args:
               limit: "{{ event.payload.meta.hosts }}"
     - name: rule_24
-      condition:
-        all:
-          - event.payload.severity == "critical"
-          - event.payload.value > 100
-          - event.payload.message is match("error.*")
-          - event.payload.rule_count == 24
+      condition: event.payload.severity == "critical" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.rule_count == 24
       actions:
         - run_job_template:
             organization: "Perf Org"
@@ -321,12 +201,7 @@
             job_args:
               limit: "{{ event.payload.meta.hosts }}"
     - name: rule_25
-      condition:
-        all:
-          - event.payload.severity == "critical"
-          - event.payload.value > 100
-          - event.payload.message is match("error.*")
-          - event.payload.rule_count == 25
+      condition: event.payload.severity == "critical" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.rule_count == 25
       actions:
         - run_job_template:
             organization: "Perf Org"
@@ -334,12 +209,7 @@
             job_args:
               limit: "{{ event.payload.meta.hosts }}"
     - name: rule_26
-      condition:
-        all:
-          - event.payload.severity == "critical"
-          - event.payload.value > 100
-          - event.payload.message is match("error.*")
-          - event.payload.rule_count == 26
+      condition: event.payload.severity == "critical" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.rule_count == 26
       actions:
         - run_job_template:
             organization: "Perf Org"
@@ -347,12 +217,7 @@
             job_args:
               limit: "{{ event.payload.meta.hosts }}"
     - name: rule_27
-      condition:
-        all:
-          - event.payload.severity == "critical"
-          - event.payload.value > 100
-          - event.payload.message is match("error.*")
-          - event.payload.rule_count == 27
+      condition: event.payload.severity == "critical" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.rule_count == 27
       actions:
         - run_job_template:
             organization: "Perf Org"
@@ -360,12 +225,7 @@
             job_args:
               limit: "{{ event.payload.meta.hosts }}"
     - name: rule_28
-      condition:
-        all:
-          - event.payload.severity == "critical"
-          - event.payload.value > 100
-          - event.payload.message is match("error.*")
-          - event.payload.rule_count == 28
+      condition: event.payload.severity == "critical" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.rule_count == 28
       actions:
         - run_job_template:
             organization: "Perf Org"
@@ -373,12 +233,7 @@
             job_args:
               limit: "{{ event.payload.meta.hosts }}"
     - name: rule_29
-      condition:
-        all:
-          - event.payload.severity == "critical"
-          - event.payload.value > 100
-          - event.payload.message is match("error.*")
-          - event.payload.rule_count == 29
+      condition: event.payload.severity == "critical" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.rule_count == 29
       actions:
         - run_job_template:
             organization: "Perf Org"
@@ -386,12 +241,7 @@
             job_args:
               limit: "{{ event.payload.meta.hosts }}"
     - name: rule_30
-      condition:
-        all:
-          - event.payload.severity == "critical"
-          - event.payload.value > 100
-          - event.payload.message is match("error.*")
-          - event.payload.rule_count == 30
+      condition: event.payload.severity == "critical" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.rule_count == 30
       actions:
         - run_job_template:
             organization: "Perf Org"
@@ -399,12 +249,7 @@
             job_args:
               limit: "{{ event.payload.meta.hosts }}"
     - name: rule_31
-      condition:
-        all:
-          - event.payload.severity == "critical"
-          - event.payload.value > 100
-          - event.payload.message is match("error.*")
-          - event.payload.rule_count == 31
+      condition: event.payload.severity == "critical" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.rule_count == 31
       actions:
         - run_job_template:
             organization: "Perf Org"
@@ -412,12 +257,7 @@
             job_args:
               limit: "{{ event.payload.meta.hosts }}"
     - name: rule_32
-      condition:
-        all:
-          - event.payload.severity == "critical"
-          - event.payload.value > 100
-          - event.payload.message is match("error.*")
-          - event.payload.rule_count == 32
+      condition: event.payload.severity == "critical" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.rule_count == 32
       actions:
         - run_job_template:
             organization: "Perf Org"
@@ -425,12 +265,7 @@
             job_args:
               limit: "{{ event.payload.meta.hosts }}"
     - name: rule_33
-      condition:
-        all:
-          - event.payload.severity == "critical"
-          - event.payload.value > 100
-          - event.payload.message is match("error.*")
-          - event.payload.rule_count == 33
+      condition: event.payload.severity == "critical" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.rule_count == 33
       actions:
         - run_job_template:
             organization: "Perf Org"
@@ -438,12 +273,7 @@
             job_args:
               limit: "{{ event.payload.meta.hosts }}"
     - name: rule_34
-      condition:
-        all:
-          - event.payload.severity == "critical"
-          - event.payload.value > 100
-          - event.payload.message is match("error.*")
-          - event.payload.rule_count == 34
+      condition: event.payload.severity == "critical" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.rule_count == 34
       actions:
         - run_job_template:
             organization: "Perf Org"
@@ -451,12 +281,7 @@
             job_args:
               limit: "{{ event.payload.meta.hosts }}"
     - name: rule_35
-      condition:
-        all:
-          - event.payload.severity == "critical"
-          - event.payload.value > 100
-          - event.payload.message is match("error.*")
-          - event.payload.rule_count == 35
+      condition: event.payload.severity == "critical" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.rule_count == 35
       actions:
         - run_job_template:
             organization: "Perf Org"
@@ -464,12 +289,7 @@
             job_args:
               limit: "{{ event.payload.meta.hosts }}"
     - name: rule_36
-      condition:
-        all:
-          - event.payload.severity == "critical"
-          - event.payload.value > 100
-          - event.payload.message is match("error.*")
-          - event.payload.rule_count == 36
+      condition: event.payload.severity == "critical" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.rule_count == 36
       actions:
         - run_job_template:
             organization: "Perf Org"
@@ -477,12 +297,7 @@
             job_args:
               limit: "{{ event.payload.meta.hosts }}"
     - name: rule_37
-      condition:
-        all:
-          - event.payload.severity == "critical"
-          - event.payload.value > 100
-          - event.payload.message is match("error.*")
-          - event.payload.rule_count == 37
+      condition: event.payload.severity == "critical" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.rule_count == 37
       actions:
         - run_job_template:
             organization: "Perf Org"
@@ -490,12 +305,7 @@
             job_args:
               limit: "{{ event.payload.meta.hosts }}"
     - name: rule_38
-      condition:
-        all:
-          - event.payload.severity == "critical"
-          - event.payload.value > 100
-          - event.payload.message is match("error.*")
-          - event.payload.rule_count == 38
+      condition: event.payload.severity == "critical" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.rule_count == 38
       actions:
         - run_job_template:
             organization: "Perf Org"
@@ -503,12 +313,7 @@
             job_args:
               limit: "{{ event.payload.meta.hosts }}"
     - name: rule_39
-      condition:
-        all:
-          - event.payload.severity == "critical"
-          - event.payload.value > 100
-          - event.payload.message is match("error.*")
-          - event.payload.rule_count == 39
+      condition: event.payload.severity == "critical" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.rule_count == 39
       actions:
         - run_job_template:
             organization: "Perf Org"
@@ -516,12 +321,7 @@
             job_args:
               limit: "{{ event.payload.meta.hosts }}"
     - name: rule_40
-      condition:
-        all:
-          - event.payload.severity == "critical"
-          - event.payload.value > 100
-          - event.payload.message is match("error.*")
-          - event.payload.rule_count == 40
+      condition: event.payload.severity == "critical" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.rule_count == 40
       actions:
         - run_job_template:
             organization: "Perf Org"
@@ -529,12 +329,7 @@
             job_args:
               limit: "{{ event.payload.meta.hosts }}"
     - name: rule_41
-      condition:
-        all:
-          - event.payload.severity == "critical"
-          - event.payload.value > 100
-          - event.payload.message is match("error.*")
-          - event.payload.rule_count == 41
+      condition: event.payload.severity == "critical" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.rule_count == 41
       actions:
         - run_job_template:
             organization: "Perf Org"
@@ -542,12 +337,7 @@
             job_args:
               limit: "{{ event.payload.meta.hosts }}"
     - name: rule_42
-      condition:
-        all:
-          - event.payload.severity == "critical"
-          - event.payload.value > 100
-          - event.payload.message is match("error.*")
-          - event.payload.rule_count == 42
+      condition: event.payload.severity == "critical" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.rule_count == 42
       actions:
         - run_job_template:
             organization: "Perf Org"
@@ -555,12 +345,7 @@
             job_args:
               limit: "{{ event.payload.meta.hosts }}"
     - name: rule_43
-      condition:
-        all:
-          - event.payload.severity == "critical"
-          - event.payload.value > 100
-          - event.payload.message is match("error.*")
-          - event.payload.rule_count == 43
+      condition: event.payload.severity == "critical" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.rule_count == 43
       actions:
         - run_job_template:
             organization: "Perf Org"
@@ -568,12 +353,7 @@
             job_args:
               limit: "{{ event.payload.meta.hosts }}"
     - name: rule_44
-      condition:
-        all:
-          - event.payload.severity == "critical"
-          - event.payload.value > 100
-          - event.payload.message is match("error.*")
-          - event.payload.rule_count == 44
+      condition: event.payload.severity == "critical" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.rule_count == 44
       actions:
         - run_job_template:
             organization: "Perf Org"
@@ -581,12 +361,7 @@
             job_args:
               limit: "{{ event.payload.meta.hosts }}"
     - name: rule_45
-      condition:
-        all:
-          - event.payload.severity == "critical"
-          - event.payload.value > 100
-          - event.payload.message is match("error.*")
-          - event.payload.rule_count == 45
+      condition: event.payload.severity == "critical" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.rule_count == 45
       actions:
         - run_job_template:
             organization: "Perf Org"
@@ -594,12 +369,7 @@
             job_args:
               limit: "{{ event.payload.meta.hosts }}"
     - name: rule_46
-      condition:
-        all:
-          - event.payload.severity == "critical"
-          - event.payload.value > 100
-          - event.payload.message is match("error.*")
-          - event.payload.rule_count == 46
+      condition: event.payload.severity == "critical" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.rule_count == 46
       actions:
         - run_job_template:
             organization: "Perf Org"
@@ -607,12 +377,7 @@
             job_args:
               limit: "{{ event.payload.meta.hosts }}"
     - name: rule_47
-      condition:
-        all:
-          - event.payload.severity == "critical"
-          - event.payload.value > 100
-          - event.payload.message is match("error.*")
-          - event.payload.rule_count == 47
+      condition: event.payload.severity == "critical" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.rule_count == 47
       actions:
         - run_job_template:
             organization: "Perf Org"
@@ -620,12 +385,7 @@
             job_args:
               limit: "{{ event.payload.meta.hosts }}"
     - name: rule_48
-      condition:
-        all:
-          - event.payload.severity == "critical"
-          - event.payload.value > 100
-          - event.payload.message is match("error.*")
-          - event.payload.rule_count == 48
+      condition: event.payload.severity == "critical" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.rule_count == 48
       actions:
         - run_job_template:
             organization: "Perf Org"
@@ -633,12 +393,7 @@
             job_args:
               limit: "{{ event.payload.meta.hosts }}"
     - name: rule_49
-      condition:
-        all:
-          - event.payload.severity == "critical"
-          - event.payload.value > 100
-          - event.payload.message is match("error.*")
-          - event.payload.rule_count == 49
+      condition: event.payload.severity == "critical" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.rule_count == 49
       actions:
         - run_job_template:
             organization: "Perf Org"
@@ -646,12 +401,7 @@
             job_args:
               limit: "{{ event.payload.meta.hosts }}"
     - name: rule_50
-      condition:
-        all:
-          - event.payload.severity == "critical"
-          - event.payload.value > 100
-          - event.payload.message is match("error.*")
-          - event.payload.rule_count == 50
+      condition: event.payload.severity == "critical" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.rule_count == 50
       actions:
         - run_job_template:
             organization: "Perf Org"
@@ -659,12 +409,7 @@
             job_args:
               limit: "{{ event.payload.meta.hosts }}"
     - name: rule_51
-      condition:
-        all:
-          - event.payload.severity == "critical"
-          - event.payload.value > 100
-          - event.payload.message is match("error.*")
-          - event.payload.rule_count == 51
+      condition: event.payload.severity == "critical" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.rule_count == 51
       actions:
         - run_job_template:
             organization: "Perf Org"
@@ -672,12 +417,7 @@
             job_args:
               limit: "{{ event.payload.meta.hosts }}"
     - name: rule_52
-      condition:
-        all:
-          - event.payload.severity == "critical"
-          - event.payload.value > 100
-          - event.payload.message is match("error.*")
-          - event.payload.rule_count == 52
+      condition: event.payload.severity == "critical" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.rule_count == 52
       actions:
         - run_job_template:
             organization: "Perf Org"
@@ -685,12 +425,7 @@
             job_args:
               limit: "{{ event.payload.meta.hosts }}"
     - name: rule_53
-      condition:
-        all:
-          - event.payload.severity == "critical"
-          - event.payload.value > 100
-          - event.payload.message is match("error.*")
-          - event.payload.rule_count == 53
+      condition: event.payload.severity == "critical" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.rule_count == 53
       actions:
         - run_job_template:
             organization: "Perf Org"
@@ -698,12 +433,7 @@
             job_args:
               limit: "{{ event.payload.meta.hosts }}"
     - name: rule_54
-      condition:
-        all:
-          - event.payload.severity == "critical"
-          - event.payload.value > 100
-          - event.payload.message is match("error.*")
-          - event.payload.rule_count == 54
+      condition: event.payload.severity == "critical" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.rule_count == 54
       actions:
         - run_job_template:
             organization: "Perf Org"
@@ -711,12 +441,7 @@
             job_args:
               limit: "{{ event.payload.meta.hosts }}"
     - name: rule_55
-      condition:
-        all:
-          - event.payload.severity == "critical"
-          - event.payload.value > 100
-          - event.payload.message is match("error.*")
-          - event.payload.rule_count == 55
+      condition: event.payload.severity == "critical" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.rule_count == 55
       actions:
         - run_job_template:
             organization: "Perf Org"
@@ -724,12 +449,7 @@
             job_args:
               limit: "{{ event.payload.meta.hosts }}"
     - name: rule_56
-      condition:
-        all:
-          - event.payload.severity == "critical"
-          - event.payload.value > 100
-          - event.payload.message is match("error.*")
-          - event.payload.rule_count == 56
+      condition: event.payload.severity == "critical" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.rule_count == 56
       actions:
         - run_job_template:
             organization: "Perf Org"
@@ -737,12 +457,7 @@
             job_args:
               limit: "{{ event.payload.meta.hosts }}"
     - name: rule_57
-      condition:
-        all:
-          - event.payload.severity == "critical"
-          - event.payload.value > 100
-          - event.payload.message is match("error.*")
-          - event.payload.rule_count == 57
+      condition: event.payload.severity == "critical" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.rule_count == 57
       actions:
         - run_job_template:
             organization: "Perf Org"
@@ -750,12 +465,7 @@
             job_args:
               limit: "{{ event.payload.meta.hosts }}"
     - name: rule_58
-      condition:
-        all:
-          - event.payload.severity == "critical"
-          - event.payload.value > 100
-          - event.payload.message is match("error.*")
-          - event.payload.rule_count == 58
+      condition: event.payload.severity == "critical" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.rule_count == 58
       actions:
         - run_job_template:
             organization: "Perf Org"
@@ -763,12 +473,7 @@
             job_args:
               limit: "{{ event.payload.meta.hosts }}"
     - name: rule_59
-      condition:
-        all:
-          - event.payload.severity == "critical"
-          - event.payload.value > 100
-          - event.payload.message is match("error.*")
-          - event.payload.rule_count == 59
+      condition: event.payload.severity == "critical" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.rule_count == 59
       actions:
         - run_job_template:
             organization: "Perf Org"
@@ -776,12 +481,7 @@
             job_args:
               limit: "{{ event.payload.meta.hosts }}"
     - name: rule_60
-      condition:
-        all:
-          - event.payload.severity == "critical"
-          - event.payload.value > 100
-          - event.payload.message is match("error.*")
-          - event.payload.rule_count == 60
+      condition: event.payload.severity == "critical" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.rule_count == 60
       actions:
         - run_job_template:
             organization: "Perf Org"
@@ -789,12 +489,7 @@
             job_args:
               limit: "{{ event.payload.meta.hosts }}"
     - name: rule_61
-      condition:
-        all:
-          - event.payload.severity == "critical"
-          - event.payload.value > 100
-          - event.payload.message is match("error.*")
-          - event.payload.rule_count == 61
+      condition: event.payload.severity == "critical" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.rule_count == 61
       actions:
         - run_job_template:
             organization: "Perf Org"
@@ -802,12 +497,7 @@
             job_args:
               limit: "{{ event.payload.meta.hosts }}"
     - name: rule_62
-      condition:
-        all:
-          - event.payload.severity == "critical"
-          - event.payload.value > 100
-          - event.payload.message is match("error.*")
-          - event.payload.rule_count == 62
+      condition: event.payload.severity == "critical" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.rule_count == 62
       actions:
         - run_job_template:
             organization: "Perf Org"
@@ -815,12 +505,7 @@
             job_args:
               limit: "{{ event.payload.meta.hosts }}"
     - name: rule_63
-      condition:
-        all:
-          - event.payload.severity == "critical"
-          - event.payload.value > 100
-          - event.payload.message is match("error.*")
-          - event.payload.rule_count == 63
+      condition: event.payload.severity == "critical" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.rule_count == 63
       actions:
         - run_job_template:
             organization: "Perf Org"
@@ -828,12 +513,7 @@
             job_args:
               limit: "{{ event.payload.meta.hosts }}"
     - name: rule_64
-      condition:
-        all:
-          - event.payload.severity == "critical"
-          - event.payload.value > 100
-          - event.payload.message is match("error.*")
-          - event.payload.rule_count == 64
+      condition: event.payload.severity == "critical" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.rule_count == 64
       actions:
         - run_job_template:
             organization: "Perf Org"
@@ -841,12 +521,7 @@
             job_args:
               limit: "{{ event.payload.meta.hosts }}"
     - name: rule_65
-      condition:
-        all:
-          - event.payload.severity == "critical"
-          - event.payload.value > 100
-          - event.payload.message is match("error.*")
-          - event.payload.rule_count == 65
+      condition: event.payload.severity == "critical" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.rule_count == 65
       actions:
         - run_job_template:
             organization: "Perf Org"
@@ -854,12 +529,7 @@
             job_args:
               limit: "{{ event.payload.meta.hosts }}"
     - name: rule_66
-      condition:
-        all:
-          - event.payload.severity == "critical"
-          - event.payload.value > 100
-          - event.payload.message is match("error.*")
-          - event.payload.rule_count == 66
+      condition: event.payload.severity == "critical" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.rule_count == 66
       actions:
         - run_job_template:
             organization: "Perf Org"
@@ -867,12 +537,7 @@
             job_args:
               limit: "{{ event.payload.meta.hosts }}"
     - name: rule_67
-      condition:
-        all:
-          - event.payload.severity == "critical"
-          - event.payload.value > 100
-          - event.payload.message is match("error.*")
-          - event.payload.rule_count == 67
+      condition: event.payload.severity == "critical" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.rule_count == 67
       actions:
         - run_job_template:
             organization: "Perf Org"
@@ -880,12 +545,7 @@
             job_args:
               limit: "{{ event.payload.meta.hosts }}"
     - name: rule_68
-      condition:
-        all:
-          - event.payload.severity == "critical"
-          - event.payload.value > 100
-          - event.payload.message is match("error.*")
-          - event.payload.rule_count == 68
+      condition: event.payload.severity == "critical" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.rule_count == 68
       actions:
         - run_job_template:
             organization: "Perf Org"
@@ -893,12 +553,7 @@
             job_args:
               limit: "{{ event.payload.meta.hosts }}"
     - name: rule_69
-      condition:
-        all:
-          - event.payload.severity == "critical"
-          - event.payload.value > 100
-          - event.payload.message is match("error.*")
-          - event.payload.rule_count == 69
+      condition: event.payload.severity == "critical" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.rule_count == 69
       actions:
         - run_job_template:
             organization: "Perf Org"
@@ -906,12 +561,7 @@
             job_args:
               limit: "{{ event.payload.meta.hosts }}"
     - name: rule_70
-      condition:
-        all:
-          - event.payload.severity == "critical"
-          - event.payload.value > 100
-          - event.payload.message is match("error.*")
-          - event.payload.rule_count == 70
+      condition: event.payload.severity == "critical" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.rule_count == 70
       actions:
         - run_job_template:
             organization: "Perf Org"
@@ -919,12 +569,7 @@
             job_args:
               limit: "{{ event.payload.meta.hosts }}"
     - name: rule_71
-      condition:
-        all:
-          - event.payload.severity == "critical"
-          - event.payload.value > 100
-          - event.payload.message is match("error.*")
-          - event.payload.rule_count == 71
+      condition: event.payload.severity == "critical" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.rule_count == 71
       actions:
         - run_job_template:
             organization: "Perf Org"
@@ -932,12 +577,7 @@
             job_args:
               limit: "{{ event.payload.meta.hosts }}"
     - name: rule_72
-      condition:
-        all:
-          - event.payload.severity == "critical"
-          - event.payload.value > 100
-          - event.payload.message is match("error.*")
-          - event.payload.rule_count == 72
+      condition: event.payload.severity == "critical" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.rule_count == 72
       actions:
         - run_job_template:
             organization: "Perf Org"
@@ -945,12 +585,7 @@
             job_args:
               limit: "{{ event.payload.meta.hosts }}"
     - name: rule_73
-      condition:
-        all:
-          - event.payload.severity == "critical"
-          - event.payload.value > 100
-          - event.payload.message is match("error.*")
-          - event.payload.rule_count == 73
+      condition: event.payload.severity == "critical" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.rule_count == 73
       actions:
         - run_job_template:
             organization: "Perf Org"
@@ -958,12 +593,7 @@
             job_args:
               limit: "{{ event.payload.meta.hosts }}"
     - name: rule_74
-      condition:
-        all:
-          - event.payload.severity == "critical"
-          - event.payload.value > 100
-          - event.payload.message is match("error.*")
-          - event.payload.rule_count == 74
+      condition: event.payload.severity == "critical" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.rule_count == 74
       actions:
         - run_job_template:
             organization: "Perf Org"
@@ -971,12 +601,7 @@
             job_args:
               limit: "{{ event.payload.meta.hosts }}"
     - name: rule_75
-      condition:
-        all:
-          - event.payload.severity == "critical"
-          - event.payload.value > 100
-          - event.payload.message is match("error.*")
-          - event.payload.rule_count == 75
+      condition: event.payload.severity == "critical" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.rule_count == 75
       actions:
         - run_job_template:
             organization: "Perf Org"
@@ -984,12 +609,7 @@
             job_args:
               limit: "{{ event.payload.meta.hosts }}"
     - name: rule_76
-      condition:
-        all:
-          - event.payload.severity == "critical"
-          - event.payload.value > 100
-          - event.payload.message is match("error.*")
-          - event.payload.rule_count == 76
+      condition: event.payload.severity == "critical" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.rule_count == 76
       actions:
         - run_job_template:
             organization: "Perf Org"
@@ -997,12 +617,7 @@
             job_args:
               limit: "{{ event.payload.meta.hosts }}"
     - name: rule_77
-      condition:
-        all:
-          - event.payload.severity == "critical"
-          - event.payload.value > 100
-          - event.payload.message is match("error.*")
-          - event.payload.rule_count == 77
+      condition: event.payload.severity == "critical" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.rule_count == 77
       actions:
         - run_job_template:
             organization: "Perf Org"
@@ -1010,12 +625,7 @@
             job_args:
               limit: "{{ event.payload.meta.hosts }}"
     - name: rule_78
-      condition:
-        all:
-          - event.payload.severity == "critical"
-          - event.payload.value > 100
-          - event.payload.message is match("error.*")
-          - event.payload.rule_count == 78
+      condition: event.payload.severity == "critical" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.rule_count == 78
       actions:
         - run_job_template:
             organization: "Perf Org"
@@ -1023,12 +633,7 @@
             job_args:
               limit: "{{ event.payload.meta.hosts }}"
     - name: rule_79
-      condition:
-        all:
-          - event.payload.severity == "critical"
-          - event.payload.value > 100
-          - event.payload.message is match("error.*")
-          - event.payload.rule_count == 79
+      condition: event.payload.severity == "critical" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.rule_count == 79
       actions:
         - run_job_template:
             organization: "Perf Org"
@@ -1036,12 +641,7 @@
             job_args:
               limit: "{{ event.payload.meta.hosts }}"
     - name: rule_80
-      condition:
-        all:
-          - event.payload.severity == "critical"
-          - event.payload.value > 100
-          - event.payload.message is match("error.*")
-          - event.payload.rule_count == 80
+      condition: event.payload.severity == "critical" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.rule_count == 80
       actions:
         - run_job_template:
             organization: "Perf Org"
@@ -1049,12 +649,7 @@
             job_args:
               limit: "{{ event.payload.meta.hosts }}"
     - name: rule_81
-      condition:
-        all:
-          - event.payload.severity == "critical"
-          - event.payload.value > 100
-          - event.payload.message is match("error.*")
-          - event.payload.rule_count == 81
+      condition: event.payload.severity == "critical" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.rule_count == 81
       actions:
         - run_job_template:
             organization: "Perf Org"
@@ -1062,12 +657,7 @@
             job_args:
               limit: "{{ event.payload.meta.hosts }}"
     - name: rule_82
-      condition:
-        all:
-          - event.payload.severity == "critical"
-          - event.payload.value > 100
-          - event.payload.message is match("error.*")
-          - event.payload.rule_count == 82
+      condition: event.payload.severity == "critical" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.rule_count == 82
       actions:
         - run_job_template:
             organization: "Perf Org"
@@ -1075,12 +665,7 @@
             job_args:
               limit: "{{ event.payload.meta.hosts }}"
     - name: rule_83
-      condition:
-        all:
-          - event.payload.severity == "critical"
-          - event.payload.value > 100
-          - event.payload.message is match("error.*")
-          - event.payload.rule_count == 83
+      condition: event.payload.severity == "critical" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.rule_count == 83
       actions:
         - run_job_template:
             organization: "Perf Org"
@@ -1088,12 +673,7 @@
             job_args:
               limit: "{{ event.payload.meta.hosts }}"
     - name: rule_84
-      condition:
-        all:
-          - event.payload.severity == "critical"
-          - event.payload.value > 100
-          - event.payload.message is match("error.*")
-          - event.payload.rule_count == 84
+      condition: event.payload.severity == "critical" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.rule_count == 84
       actions:
         - run_job_template:
             organization: "Perf Org"
@@ -1101,12 +681,7 @@
             job_args:
               limit: "{{ event.payload.meta.hosts }}"
     - name: rule_85
-      condition:
-        all:
-          - event.payload.severity == "critical"
-          - event.payload.value > 100
-          - event.payload.message is match("error.*")
-          - event.payload.rule_count == 85
+      condition: event.payload.severity == "critical" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.rule_count == 85
       actions:
         - run_job_template:
             organization: "Perf Org"
@@ -1114,12 +689,7 @@
             job_args:
               limit: "{{ event.payload.meta.hosts }}"
     - name: rule_86
-      condition:
-        all:
-          - event.payload.severity == "critical"
-          - event.payload.value > 100
-          - event.payload.message is match("error.*")
-          - event.payload.rule_count == 86
+      condition: event.payload.severity == "critical" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.rule_count == 86
       actions:
         - run_job_template:
             organization: "Perf Org"
@@ -1127,12 +697,7 @@
             job_args:
               limit: "{{ event.payload.meta.hosts }}"
     - name: rule_87
-      condition:
-        all:
-          - event.payload.severity == "critical"
-          - event.payload.value > 100
-          - event.payload.message is match("error.*")
-          - event.payload.rule_count == 87
+      condition: event.payload.severity == "critical" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.rule_count == 87
       actions:
         - run_job_template:
             organization: "Perf Org"
@@ -1140,12 +705,7 @@
             job_args:
               limit: "{{ event.payload.meta.hosts }}"
     - name: rule_88
-      condition:
-        all:
-          - event.payload.severity == "critical"
-          - event.payload.value > 100
-          - event.payload.message is match("error.*")
-          - event.payload.rule_count == 88
+      condition: event.payload.severity == "critical" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.rule_count == 88
       actions:
         - run_job_template:
             organization: "Perf Org"
@@ -1153,12 +713,7 @@
             job_args:
               limit: "{{ event.payload.meta.hosts }}"
     - name: rule_89
-      condition:
-        all:
-          - event.payload.severity == "critical"
-          - event.payload.value > 100
-          - event.payload.message is match("error.*")
-          - event.payload.rule_count == 89
+      condition: event.payload.severity == "critical" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.rule_count == 89
       actions:
         - run_job_template:
             organization: "Perf Org"
@@ -1166,12 +721,7 @@
             job_args:
               limit: "{{ event.payload.meta.hosts }}"
     - name: rule_90
-      condition:
-        all:
-          - event.payload.severity == "critical"
-          - event.payload.value > 100
-          - event.payload.message is match("error.*")
-          - event.payload.rule_count == 90
+      condition: event.payload.severity == "critical" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.rule_count == 90
       actions:
         - run_job_template:
             organization: "Perf Org"
@@ -1179,12 +729,7 @@
             job_args:
               limit: "{{ event.payload.meta.hosts }}"
     - name: rule_91
-      condition:
-        all:
-          - event.payload.severity == "critical"
-          - event.payload.value > 100
-          - event.payload.message is match("error.*")
-          - event.payload.rule_count == 91
+      condition: event.payload.severity == "critical" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.rule_count == 91
       actions:
         - run_job_template:
             organization: "Perf Org"
@@ -1192,12 +737,7 @@
             job_args:
               limit: "{{ event.payload.meta.hosts }}"
     - name: rule_92
-      condition:
-        all:
-          - event.payload.severity == "critical"
-          - event.payload.value > 100
-          - event.payload.message is match("error.*")
-          - event.payload.rule_count == 92
+      condition: event.payload.severity == "critical" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.rule_count == 92
       actions:
         - run_job_template:
             organization: "Perf Org"
@@ -1205,12 +745,7 @@
             job_args:
               limit: "{{ event.payload.meta.hosts }}"
     - name: rule_93
-      condition:
-        all:
-          - event.payload.severity == "critical"
-          - event.payload.value > 100
-          - event.payload.message is match("error.*")
-          - event.payload.rule_count == 93
+      condition: event.payload.severity == "critical" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.rule_count == 93
       actions:
         - run_job_template:
             organization: "Perf Org"
@@ -1218,12 +753,7 @@
             job_args:
               limit: "{{ event.payload.meta.hosts }}"
     - name: rule_94
-      condition:
-        all:
-          - event.payload.severity == "critical"
-          - event.payload.value > 100
-          - event.payload.message is match("error.*")
-          - event.payload.rule_count == 94
+      condition: event.payload.severity == "critical" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.rule_count == 94
       actions:
         - run_job_template:
             organization: "Perf Org"
@@ -1231,12 +761,7 @@
             job_args:
               limit: "{{ event.payload.meta.hosts }}"
     - name: rule_95
-      condition:
-        all:
-          - event.payload.severity == "critical"
-          - event.payload.value > 100
-          - event.payload.message is match("error.*")
-          - event.payload.rule_count == 95
+      condition: event.payload.severity == "critical" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.rule_count == 95
       actions:
         - run_job_template:
             organization: "Perf Org"
@@ -1244,12 +769,7 @@
             job_args:
               limit: "{{ event.payload.meta.hosts }}"
     - name: rule_96
-      condition:
-        all:
-          - event.payload.severity == "critical"
-          - event.payload.value > 100
-          - event.payload.message is match("error.*")
-          - event.payload.rule_count == 96
+      condition: event.payload.severity == "critical" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.rule_count == 96
       actions:
         - run_job_template:
             organization: "Perf Org"
@@ -1257,12 +777,7 @@
             job_args:
               limit: "{{ event.payload.meta.hosts }}"
     - name: rule_97
-      condition:
-        all:
-          - event.payload.severity == "critical"
-          - event.payload.value > 100
-          - event.payload.message is match("error.*")
-          - event.payload.rule_count == 97
+      condition: event.payload.severity == "critical" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.rule_count == 97
       actions:
         - run_job_template:
             organization: "Perf Org"
@@ -1270,12 +785,7 @@
             job_args:
               limit: "{{ event.payload.meta.hosts }}"
     - name: rule_98
-      condition:
-        all:
-          - event.payload.severity == "critical"
-          - event.payload.value > 100
-          - event.payload.message is match("error.*")
-          - event.payload.rule_count == 98
+      condition: event.payload.severity == "critical" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.rule_count == 98
       actions:
         - run_job_template:
             organization: "Perf Org"
@@ -1283,12 +793,7 @@
             job_args:
               limit: "{{ event.payload.meta.hosts }}"
     - name: rule_99
-      condition:
-        all:
-          - event.payload.severity == "critical"
-          - event.payload.value > 100
-          - event.payload.message is match("error.*")
-          - event.payload.rule_count == 99
+      condition: event.payload.severity == "critical" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.rule_count == 99
       actions:
         - run_job_template:
             organization: "Perf Org"
@@ -1296,12 +801,7 @@
             job_args:
               limit: "{{ event.payload.meta.hosts }}"
     - name: rule_100
-      condition:
-        all:
-          - event.payload.severity == "critical"
-          - event.payload.value > 100
-          - event.payload.message is match("error.*")
-          - event.payload.rule_count == 100
+      condition: event.payload.severity == "critical" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.rule_count == 100
       actions:
         - run_job_template:
             organization: "Perf Org"
