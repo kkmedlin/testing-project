@@ -1,7 +1,7 @@
 ---
 # Generated for the EDA max-rules-per-rulebook performance test.
-# Rule i matches when the event carries rule_count >= i, so a single event
-# can match all N rules while every rule remains distinct.
+# Rule i matches when the event carries rule_count == i, so only the
+# selected rule matches.
 - name: Performance rules 90
   match_multiple_rules: false
   hosts: all
