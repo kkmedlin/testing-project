@@ -1,6 +1,0 @@
-- hosts: all
-  gather_facts: false
-  tasks:
-  - name: Run gen host status base tasks
-    ansible.builtin.include_tasks:
-      file: gen_host_status_base.yml
