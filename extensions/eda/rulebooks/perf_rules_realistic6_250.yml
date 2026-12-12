@@ -1,0 +1,2011 @@
+---
+# Generated for the realistic 6-condition family.
+# Shared top-level filters plus two unique nested leaves per rule.
+- name: Realistic 6-condition rules 250
+  match_multiple_rules: false
+  hosts: all
+  sources:
+    - ansible.eda.webhook:
+        port: 5000
+  rules:
+    - name: rule_1
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 1 and event.payload.details.code == "E0001"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_2
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 2 and event.payload.details.code == "E0002"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_3
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 3 and event.payload.details.code == "E0003"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_4
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 4 and event.payload.details.code == "E0004"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_5
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 5 and event.payload.details.code == "E0005"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_6
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 6 and event.payload.details.code == "E0006"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_7
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 7 and event.payload.details.code == "E0007"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_8
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 8 and event.payload.details.code == "E0008"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_9
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 9 and event.payload.details.code == "E0009"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_10
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 10 and event.payload.details.code == "E0010"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_11
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 11 and event.payload.details.code == "E0011"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_12
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 12 and event.payload.details.code == "E0012"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_13
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 13 and event.payload.details.code == "E0013"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_14
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 14 and event.payload.details.code == "E0014"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_15
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 15 and event.payload.details.code == "E0015"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_16
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 16 and event.payload.details.code == "E0016"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_17
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 17 and event.payload.details.code == "E0017"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_18
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 18 and event.payload.details.code == "E0018"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_19
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 19 and event.payload.details.code == "E0019"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_20
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 20 and event.payload.details.code == "E0020"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_21
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 21 and event.payload.details.code == "E0021"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_22
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 22 and event.payload.details.code == "E0022"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_23
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 23 and event.payload.details.code == "E0023"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_24
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 24 and event.payload.details.code == "E0024"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_25
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 25 and event.payload.details.code == "E0025"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_26
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 26 and event.payload.details.code == "E0026"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_27
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 27 and event.payload.details.code == "E0027"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_28
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 28 and event.payload.details.code == "E0028"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_29
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 29 and event.payload.details.code == "E0029"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_30
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 30 and event.payload.details.code == "E0030"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_31
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 31 and event.payload.details.code == "E0031"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_32
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 32 and event.payload.details.code == "E0032"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_33
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 33 and event.payload.details.code == "E0033"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_34
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 34 and event.payload.details.code == "E0034"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_35
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 35 and event.payload.details.code == "E0035"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_36
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 36 and event.payload.details.code == "E0036"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_37
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 37 and event.payload.details.code == "E0037"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_38
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 38 and event.payload.details.code == "E0038"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_39
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 39 and event.payload.details.code == "E0039"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_40
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 40 and event.payload.details.code == "E0040"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_41
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 41 and event.payload.details.code == "E0041"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_42
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 42 and event.payload.details.code == "E0042"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_43
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 43 and event.payload.details.code == "E0043"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_44
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 44 and event.payload.details.code == "E0044"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_45
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 45 and event.payload.details.code == "E0045"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_46
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 46 and event.payload.details.code == "E0046"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_47
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 47 and event.payload.details.code == "E0047"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_48
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 48 and event.payload.details.code == "E0048"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_49
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 49 and event.payload.details.code == "E0049"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_50
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 50 and event.payload.details.code == "E0050"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_51
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 51 and event.payload.details.code == "E0051"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_52
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 52 and event.payload.details.code == "E0052"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_53
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 53 and event.payload.details.code == "E0053"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_54
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 54 and event.payload.details.code == "E0054"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_55
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 55 and event.payload.details.code == "E0055"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_56
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 56 and event.payload.details.code == "E0056"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_57
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 57 and event.payload.details.code == "E0057"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_58
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 58 and event.payload.details.code == "E0058"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_59
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 59 and event.payload.details.code == "E0059"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_60
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 60 and event.payload.details.code == "E0060"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_61
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 61 and event.payload.details.code == "E0061"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_62
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 62 and event.payload.details.code == "E0062"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_63
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 63 and event.payload.details.code == "E0063"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_64
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 64 and event.payload.details.code == "E0064"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_65
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 65 and event.payload.details.code == "E0065"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_66
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 66 and event.payload.details.code == "E0066"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_67
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 67 and event.payload.details.code == "E0067"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_68
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 68 and event.payload.details.code == "E0068"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_69
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 69 and event.payload.details.code == "E0069"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_70
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 70 and event.payload.details.code == "E0070"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_71
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 71 and event.payload.details.code == "E0071"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_72
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 72 and event.payload.details.code == "E0072"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_73
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 73 and event.payload.details.code == "E0073"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_74
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 74 and event.payload.details.code == "E0074"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_75
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 75 and event.payload.details.code == "E0075"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_76
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 76 and event.payload.details.code == "E0076"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_77
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 77 and event.payload.details.code == "E0077"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_78
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 78 and event.payload.details.code == "E0078"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_79
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 79 and event.payload.details.code == "E0079"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_80
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 80 and event.payload.details.code == "E0080"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_81
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 81 and event.payload.details.code == "E0081"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_82
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 82 and event.payload.details.code == "E0082"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_83
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 83 and event.payload.details.code == "E0083"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_84
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 84 and event.payload.details.code == "E0084"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_85
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 85 and event.payload.details.code == "E0085"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_86
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 86 and event.payload.details.code == "E0086"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_87
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 87 and event.payload.details.code == "E0087"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_88
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 88 and event.payload.details.code == "E0088"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_89
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 89 and event.payload.details.code == "E0089"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_90
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 90 and event.payload.details.code == "E0090"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_91
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 91 and event.payload.details.code == "E0091"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_92
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 92 and event.payload.details.code == "E0092"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_93
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 93 and event.payload.details.code == "E0093"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_94
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 94 and event.payload.details.code == "E0094"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_95
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 95 and event.payload.details.code == "E0095"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_96
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 96 and event.payload.details.code == "E0096"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_97
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 97 and event.payload.details.code == "E0097"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_98
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 98 and event.payload.details.code == "E0098"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_99
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 99 and event.payload.details.code == "E0099"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_100
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 100 and event.payload.details.code == "E0100"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_101
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 101 and event.payload.details.code == "E0101"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_102
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 102 and event.payload.details.code == "E0102"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_103
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 103 and event.payload.details.code == "E0103"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_104
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 104 and event.payload.details.code == "E0104"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_105
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 105 and event.payload.details.code == "E0105"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_106
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 106 and event.payload.details.code == "E0106"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_107
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 107 and event.payload.details.code == "E0107"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_108
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 108 and event.payload.details.code == "E0108"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_109
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 109 and event.payload.details.code == "E0109"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_110
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 110 and event.payload.details.code == "E0110"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_111
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 111 and event.payload.details.code == "E0111"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_112
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 112 and event.payload.details.code == "E0112"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_113
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 113 and event.payload.details.code == "E0113"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_114
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 114 and event.payload.details.code == "E0114"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_115
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 115 and event.payload.details.code == "E0115"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_116
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 116 and event.payload.details.code == "E0116"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_117
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 117 and event.payload.details.code == "E0117"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_118
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 118 and event.payload.details.code == "E0118"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_119
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 119 and event.payload.details.code == "E0119"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_120
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 120 and event.payload.details.code == "E0120"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_121
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 121 and event.payload.details.code == "E0121"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_122
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 122 and event.payload.details.code == "E0122"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_123
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 123 and event.payload.details.code == "E0123"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_124
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 124 and event.payload.details.code == "E0124"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_125
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 125 and event.payload.details.code == "E0125"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_126
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 126 and event.payload.details.code == "E0126"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_127
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 127 and event.payload.details.code == "E0127"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_128
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 128 and event.payload.details.code == "E0128"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_129
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 129 and event.payload.details.code == "E0129"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_130
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 130 and event.payload.details.code == "E0130"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_131
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 131 and event.payload.details.code == "E0131"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_132
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 132 and event.payload.details.code == "E0132"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_133
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 133 and event.payload.details.code == "E0133"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_134
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 134 and event.payload.details.code == "E0134"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_135
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 135 and event.payload.details.code == "E0135"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_136
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 136 and event.payload.details.code == "E0136"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_137
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 137 and event.payload.details.code == "E0137"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_138
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 138 and event.payload.details.code == "E0138"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_139
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 139 and event.payload.details.code == "E0139"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_140
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 140 and event.payload.details.code == "E0140"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_141
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 141 and event.payload.details.code == "E0141"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_142
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 142 and event.payload.details.code == "E0142"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_143
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 143 and event.payload.details.code == "E0143"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_144
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 144 and event.payload.details.code == "E0144"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_145
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 145 and event.payload.details.code == "E0145"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_146
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 146 and event.payload.details.code == "E0146"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_147
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 147 and event.payload.details.code == "E0147"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_148
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 148 and event.payload.details.code == "E0148"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_149
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 149 and event.payload.details.code == "E0149"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_150
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 150 and event.payload.details.code == "E0150"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_151
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 151 and event.payload.details.code == "E0151"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_152
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 152 and event.payload.details.code == "E0152"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_153
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 153 and event.payload.details.code == "E0153"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_154
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 154 and event.payload.details.code == "E0154"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_155
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 155 and event.payload.details.code == "E0155"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_156
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 156 and event.payload.details.code == "E0156"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_157
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 157 and event.payload.details.code == "E0157"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_158
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 158 and event.payload.details.code == "E0158"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_159
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 159 and event.payload.details.code == "E0159"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_160
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 160 and event.payload.details.code == "E0160"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_161
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 161 and event.payload.details.code == "E0161"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_162
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 162 and event.payload.details.code == "E0162"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_163
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 163 and event.payload.details.code == "E0163"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_164
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 164 and event.payload.details.code == "E0164"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_165
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 165 and event.payload.details.code == "E0165"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_166
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 166 and event.payload.details.code == "E0166"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_167
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 167 and event.payload.details.code == "E0167"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_168
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 168 and event.payload.details.code == "E0168"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_169
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 169 and event.payload.details.code == "E0169"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_170
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 170 and event.payload.details.code == "E0170"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_171
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 171 and event.payload.details.code == "E0171"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_172
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 172 and event.payload.details.code == "E0172"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_173
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 173 and event.payload.details.code == "E0173"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_174
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 174 and event.payload.details.code == "E0174"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_175
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 175 and event.payload.details.code == "E0175"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_176
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 176 and event.payload.details.code == "E0176"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_177
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 177 and event.payload.details.code == "E0177"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_178
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 178 and event.payload.details.code == "E0178"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_179
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 179 and event.payload.details.code == "E0179"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_180
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 180 and event.payload.details.code == "E0180"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_181
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 181 and event.payload.details.code == "E0181"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_182
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 182 and event.payload.details.code == "E0182"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_183
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 183 and event.payload.details.code == "E0183"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_184
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 184 and event.payload.details.code == "E0184"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_185
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 185 and event.payload.details.code == "E0185"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_186
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 186 and event.payload.details.code == "E0186"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_187
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 187 and event.payload.details.code == "E0187"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_188
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 188 and event.payload.details.code == "E0188"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_189
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 189 and event.payload.details.code == "E0189"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_190
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 190 and event.payload.details.code == "E0190"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_191
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 191 and event.payload.details.code == "E0191"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_192
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 192 and event.payload.details.code == "E0192"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_193
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 193 and event.payload.details.code == "E0193"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_194
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 194 and event.payload.details.code == "E0194"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_195
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 195 and event.payload.details.code == "E0195"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_196
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 196 and event.payload.details.code == "E0196"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_197
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 197 and event.payload.details.code == "E0197"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_198
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 198 and event.payload.details.code == "E0198"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_199
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 199 and event.payload.details.code == "E0199"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_200
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 200 and event.payload.details.code == "E0200"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_201
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 201 and event.payload.details.code == "E0201"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_202
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 202 and event.payload.details.code == "E0202"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_203
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 203 and event.payload.details.code == "E0203"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_204
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 204 and event.payload.details.code == "E0204"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_205
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 205 and event.payload.details.code == "E0205"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_206
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 206 and event.payload.details.code == "E0206"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_207
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 207 and event.payload.details.code == "E0207"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_208
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 208 and event.payload.details.code == "E0208"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_209
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 209 and event.payload.details.code == "E0209"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_210
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 210 and event.payload.details.code == "E0210"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_211
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 211 and event.payload.details.code == "E0211"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_212
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 212 and event.payload.details.code == "E0212"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_213
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 213 and event.payload.details.code == "E0213"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_214
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 214 and event.payload.details.code == "E0214"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_215
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 215 and event.payload.details.code == "E0215"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_216
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 216 and event.payload.details.code == "E0216"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_217
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 217 and event.payload.details.code == "E0217"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_218
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 218 and event.payload.details.code == "E0218"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_219
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 219 and event.payload.details.code == "E0219"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_220
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 220 and event.payload.details.code == "E0220"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_221
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 221 and event.payload.details.code == "E0221"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_222
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 222 and event.payload.details.code == "E0222"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_223
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 223 and event.payload.details.code == "E0223"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_224
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 224 and event.payload.details.code == "E0224"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_225
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 225 and event.payload.details.code == "E0225"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_226
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 226 and event.payload.details.code == "E0226"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_227
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 227 and event.payload.details.code == "E0227"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_228
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 228 and event.payload.details.code == "E0228"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_229
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 229 and event.payload.details.code == "E0229"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_230
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 230 and event.payload.details.code == "E0230"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_231
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 231 and event.payload.details.code == "E0231"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_232
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 232 and event.payload.details.code == "E0232"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_233
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 233 and event.payload.details.code == "E0233"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_234
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 234 and event.payload.details.code == "E0234"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_235
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 235 and event.payload.details.code == "E0235"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_236
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 236 and event.payload.details.code == "E0236"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_237
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 237 and event.payload.details.code == "E0237"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_238
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 238 and event.payload.details.code == "E0238"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_239
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 239 and event.payload.details.code == "E0239"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_240
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 240 and event.payload.details.code == "E0240"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_241
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 241 and event.payload.details.code == "E0241"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_242
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 242 and event.payload.details.code == "E0242"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_243
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 243 and event.payload.details.code == "E0243"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_244
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 244 and event.payload.details.code == "E0244"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_245
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 245 and event.payload.details.code == "E0245"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_246
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 246 and event.payload.details.code == "E0246"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_247
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 247 and event.payload.details.code == "E0247"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_248
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 248 and event.payload.details.code == "E0248"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_249
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 249 and event.payload.details.code == "E0249"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+    - name: rule_250
+      condition: event.payload.severity == "critical" and event.payload.source == "edr" and event.payload.value > 100 and event.payload.message is match("error.*") and event.payload.details.rule_id == 250 and event.payload.details.code == "E0250"
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.payload.meta.hosts }}"
+  execution_strategy: "parallel"
