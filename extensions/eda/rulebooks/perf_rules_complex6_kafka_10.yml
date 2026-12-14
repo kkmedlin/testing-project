@@ -1,0 +1,107 @@
+---
+# Generated for the Kafka max-rules performance test.
+# Kafka messages arrive under event.body; six ANDed checks per rule.
+- name: Kafka max rules 10
+  match_multiple_rules: false
+  hosts: all
+  sources:
+    - name: kafka_benchmark
+      ansible.eda.kafka:
+        host: "{{ host | default('localhost') }}"
+        port: "{{ port | default('9092') }}"
+        cafile: "{{ eda.filename.cafile | default(None) }}"
+        certfile: "{{ eda.filename.certfile | default(None) }}"
+        keyfile: "{{ eda.filename.keyfile | default(None) }}"
+        encoding: "{{ encoding | default('utf-8') }}"
+        topic: "{{ topic | default('benchmark') }}"
+        group_id: "{{ group_id | default('benchmark') }}"
+        offset: "{{ offset | default('earliest') }}"
+        security_protocol: "{{ security_protocol | default('PLAINTEXT') }}"
+        sasl_mechanism: "{{ sasl_mechanism | default('PLAIN') }}"
+        sasl_plain_username: "{{ sasl_plain_username | default(None) }}"
+        sasl_plain_password: "{{ sasl_plain_password | default(None) }}"
+        check_hostname: "{{ check_hostname | default(None) }}"
+        verify_mode: "{{ verify_mode | default('CERT_NONE') }}"
+        feedback: false
+  rules:
+    - name: rule_1
+      condition: event.body.severity == "critical" and event.body.value > 100 and event.body.value < 1000 and event.body.message is match("error.*") and event.body.ping == "pong" and event.body.rule_count == 1
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.body.meta.hosts }}"
+    - name: rule_2
+      condition: event.body.severity == "critical" and event.body.value > 100 and event.body.value < 1000 and event.body.message is match("error.*") and event.body.ping == "pong" and event.body.rule_count == 2
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.body.meta.hosts }}"
+    - name: rule_3
+      condition: event.body.severity == "critical" and event.body.value > 100 and event.body.value < 1000 and event.body.message is match("error.*") and event.body.ping == "pong" and event.body.rule_count == 3
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.body.meta.hosts }}"
+    - name: rule_4
+      condition: event.body.severity == "critical" and event.body.value > 100 and event.body.value < 1000 and event.body.message is match("error.*") and event.body.ping == "pong" and event.body.rule_count == 4
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.body.meta.hosts }}"
+    - name: rule_5
+      condition: event.body.severity == "critical" and event.body.value > 100 and event.body.value < 1000 and event.body.message is match("error.*") and event.body.ping == "pong" and event.body.rule_count == 5
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.body.meta.hosts }}"
+    - name: rule_6
+      condition: event.body.severity == "critical" and event.body.value > 100 and event.body.value < 1000 and event.body.message is match("error.*") and event.body.ping == "pong" and event.body.rule_count == 6
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.body.meta.hosts }}"
+    - name: rule_7
+      condition: event.body.severity == "critical" and event.body.value > 100 and event.body.value < 1000 and event.body.message is match("error.*") and event.body.ping == "pong" and event.body.rule_count == 7
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.body.meta.hosts }}"
+    - name: rule_8
+      condition: event.body.severity == "critical" and event.body.value > 100 and event.body.value < 1000 and event.body.message is match("error.*") and event.body.ping == "pong" and event.body.rule_count == 8
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.body.meta.hosts }}"
+    - name: rule_9
+      condition: event.body.severity == "critical" and event.body.value > 100 and event.body.value < 1000 and event.body.message is match("error.*") and event.body.ping == "pong" and event.body.rule_count == 9
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.body.meta.hosts }}"
+    - name: rule_10
+      condition: event.body.severity == "critical" and event.body.value > 100 and event.body.value < 1000 and event.body.message is match("error.*") and event.body.ping == "pong" and event.body.rule_count == 10
+      actions:
+        - run_job_template:
+            organization: "Perf Org"
+            name: run_basic_max_rules
+            job_args:
+              limit: "{{ event.body.meta.hosts }}"
+  execution_strategy: "parallel"
